@@ -81,7 +81,7 @@ status: ONLINE
 # 🌎 Contact
 
 - GitHub: https://github.com/AnDiaz89
-- LinkedIn: (Próximamente)
+- LinkedIn: https://www.linkedin.com/in/andres-felipe-diaz-barrios-1826ab1b8/
 
 ---
 
